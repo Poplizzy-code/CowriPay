@@ -1,7 +1,8 @@
 {
   "name": "cowripay",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "CowriPay — Nigerian fintech pitch demo: personal + business accounts, transfers, bills, savings, Ajo group savings, payroll, and an AI money coach.",
   "type": "module",
   "scripts": {
     "dev": "vite",

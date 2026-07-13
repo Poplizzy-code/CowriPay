@@ -1,16 +1,41 @@
-# React + Vite
+# CowriPay
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+CowriPay is a Nigerian fintech pitch demo — a full personal + business money app with transfers, bills, airtime, savings, group savings (Ajo), payroll, budgeting, and a Gemini-powered AI money coach.
 
-Currently, two official plugins are available:
+Everything runs client-side in the browser. There is no backend: accounts, balances, and transactions are simulated entirely in `localStorage`. No real money moves, and this is not connected to any bank or payment processor.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+- React 19 + Vite 8
+- Tailwind CSS 4
+- React Router 7
+- jsPDF (transaction receipts)
+- Google Gemini API (`@google/genai`) for the AI Coach
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting started
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Copy `.env.example` to `.env` and set `VITE_GEMINI_API_KEY` to enable the AI Coach. Without it, the rest of the app works normally — the AI Coach will just show a connection error.
+
+```bash
+npm run build     # production build to dist/
+npm run lint       # oxlint
+npm run preview    # preview the production build locally
+```
+
+## Deploying
+
+This is a static single-page app (client-side routing via `react-router-dom`'s `BrowserRouter`), so any static host works — Render, Vercel, Netlify, etc.
+
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Set `VITE_GEMINI_API_KEY` as an environment variable on the host
+- Configure an SPA rewrite/fallback (`/*` → `/index.html`), or deep links (e.g. `/transactions/:id`) will 404 on refresh
+
+## Status
+
+Pending CBN Mobile Money Operator licensing. This demo represents the product vision.

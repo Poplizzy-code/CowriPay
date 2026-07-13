@@ -22,6 +22,10 @@ import Bills from "./screens/Bills.jsx";
 import Electricity from "./screens/Electricity.jsx";
 import CableTV from "./screens/CableTV.jsx";
 import Internet from "./screens/Internet.jsx";
+import Water from "./screens/Water.jsx";
+import SchoolFees from "./screens/SchoolFees.jsx";
+import Betting from "./screens/Betting.jsx";
+import Notifications from "./screens/Notifications.jsx";
 import SaveInvest from "./screens/SaveInvest.jsx";
 import CreateSavingsGoal from "./screens/CreateSavingsGoal.jsx";
 import AddToSavings from "./screens/AddToSavings.jsx";
@@ -34,7 +38,6 @@ import FinanceOverview from "./screens/FinanceOverview.jsx";
 import ExpenseAnalysis from "./screens/ExpenseAnalysis.jsx";
 import OwnCowriPay from "./screens/OwnCowriPay.jsx";
 import More from "./screens/More.jsx";
-import Placeholder from "./screens/Placeholder.jsx";
 import BusinessRegister from "./screens/BusinessRegister.jsx";
 import BusinessDashboard from "./screens/BusinessDashboard.jsx";
 import BusinessStaff from "./screens/BusinessStaff.jsx";
@@ -78,9 +81,9 @@ function AnimatedRoutes() {
         <Route path="/bills/electricity" element={<Electricity />} />
         <Route path="/bills/cable-tv" element={<CableTV />} />
         <Route path="/bills/internet" element={<Internet />} />
-        <Route path="/bills/water" element={<Placeholder title="Water" />} />
-        <Route path="/bills/school-fees" element={<Placeholder title="School Fees" />} />
-        <Route path="/bills/betting" element={<Placeholder title="Betting" />} />
+        <Route path="/bills/water" element={<Water />} />
+        <Route path="/bills/school-fees" element={<SchoolFees />} />
+        <Route path="/bills/betting" element={<Betting />} />
         <Route path="/more" element={<More />} />
         <Route path="/finance-overview" element={<FinanceOverview />} />
         <Route path="/analysis" element={<ExpenseAnalysis />} />
@@ -108,7 +111,7 @@ function AnimatedRoutes() {
         <Route path="/ajo/create" element={<AjoCreate />} />
         <Route path="/ajo/join" element={<AjoJoin />} />
         <Route path="/ajo/group/:groupId" element={<AjoGroupDashboard />} />
-        <Route path="/notifications" element={<Placeholder title="Notifications" />} />
+        <Route path="/notifications" element={<Notifications />} />
 
         <Route path="/transactions" element={<AllTransactions />} />
         <Route path="/transactions/:id" element={<TransactionDetail />} />

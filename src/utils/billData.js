@@ -59,6 +59,16 @@ export const INTERNET_PACKAGES = {
   ],
 };
 
+export const WATER_PROVIDERS = [
+  "Lagos Water Corporation",
+  "Abuja Water Board",
+  "Rivers State Water",
+  "Kano State Water",
+  "Ogun State Water Corporation",
+];
+
+export const BETTING_PROVIDERS = ["Bet9ja", "SportyBet", "1xBet", "BetKing", "NairaBet"];
+
 export function generateElectricityToken() {
   const groups = [];
   for (let i = 0; i < 5; i++) {
